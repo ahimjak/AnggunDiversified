@@ -1,0 +1,352 @@
+:root{
+  --bg:#ffffff;
+  --text:#0b1220;
+  --muted:#5b6475;
+  --line:#e6e9ef;
+  --soft:#f6f7fb;
+  --brand:#b91c1c;
+  --brand2:#0f172a;
+  --shadow:0 12px 28px rgba(15,23,42,.10);
+  --radius:16px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Arial, Helvetica, sans-serif;color:var(--text);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 22px}
+.section{padding:64px 0}
+.section.soft{background:var(--soft)}
+h1,h2,h3{margin:0}
+p{margin:0 0 12px;line-height:1.65}
+.muted{color:var(--muted)}
+.small{font-size:13px;color:var(--muted)}
+small{opacity:.9}
+
+/* ===================== HEADER / NAV ===================== */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:#fff;border-bottom:1px solid var(--line);
+}
+
+.nav-wrap{
+  height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+
+/* ✅ Brand (logo + company name beside) */
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:800;
+  letter-spacing:.2px;
+  min-width:260px;
+}
+.brand-logo{
+  height:38px;     /* ✅ change this if want slightly bigger/smaller */
+  width:auto;
+  display:block;
+  object-fit:contain;
+}
+.brand-name{display:flex;flex-direction:column;line-height:1.1}
+.brand-title{
+  font-size:14px;
+  font-weight:900;
+  letter-spacing:.8px;
+}
+.brand-sub{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:600;
+  margin-top:2px;
+}
+
+.nav{display:flex;align-items:center}
+.nav-list{list-style:none;display:flex;gap:22px;margin:0;padding:0;align-items:center}
+.nav-a, .nav-btn{
+  font-size:14px;letter-spacing:.2px;
+  padding:10px 0;border:0;background:transparent;cursor:pointer;
+}
+.nav-item{position:relative}
+.caret{font-size:12px;opacity:.7;margin-left:6px}
+
+/* Dropdown */
+.dropdown{
+  position:absolute;
+  top:48px;
+  left:0;
+  min-width:240px;
+  padding:12px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  display:none;
+}
+.dropdown a{
+  display:block;
+  padding:10px 10px;
+  border-radius:10px;
+  font-size:14px;
+}
+.dropdown a:hover{background:var(--soft)}
+.nav-item.open > .dropdown{display:block}
+
+.nav-toggle{
+  display:none;
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:12px;
+  padding:10px 12px;
+  cursor:pointer;
+}
+
+/* Mobile menu */
+.mobile{
+  display:none;
+  border-top:1px solid var(--line);
+  background:#fff;
+}
+.mobile.open{display:block}
+.mobile a{
+  display:block;
+  padding:14px 22px;
+  border-bottom:1px solid var(--line);
+  font-size:14px;
+}
+
+/* ===================== HOME HERO ===================== */
+.hero{
+  margin-top:70px;
+  position:relative;
+  min-height:520px;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(185,28,28,.35), transparent 40%),
+    radial-gradient(circle at 10% 80%, rgba(15,23,42,.62), transparent 45%),
+    linear-gradient(135deg, #0f172a, #1f2937);
+}
+.hero-inner{
+  position:relative;
+  padding:110px 0 90px;
+  color:#fff;
+  max-width:720px;
+}
+.hero-inner h1{font-size:44px;letter-spacing:.5px;margin-bottom:12px}
+.hero-inner p{max-width:620px;color:rgba(255,255,255,.88)}
+
+/* badges + buttons */
+.badge{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.10);
+  border-radius:999px;
+  padding:8px 12px;
+  font-size:13px;
+}
+.hero-quick{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 16px;
+  border-radius:12px;
+  background:var(--brand);
+  color:#fff;
+  border:0;
+  cursor:pointer;
+  font-weight:700;
+}
+.btn.ghost{
+  background:transparent;
+  border:1px solid rgba(255,255,255,.35);
+}
+
+/* ===================== HOME CARDS / KPI / FOCUS ===================== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:0 2px 0 rgba(0,0,0,.02);
+  padding:18px;
+}
+.card h3{font-size:16px;margin-bottom:8px}
+
+/* KPI */
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.kpi-item{
+  padding:14px 16px;
+  border-radius:14px;
+  background:#fff;
+  border:1px solid var(--line);
+  min-width:220px;
+}
+.kpi-title{font-weight:900}
+.kpi-value{font-size:13px;color:var(--muted);margin-top:6px}
+
+/* Focus tiles */
+.focus{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.tile{
+  background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:16px;
+  display:flex;gap:12px;align-items:center;
+}
+.ico{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand2),var(--brand));
+}
+.tile span{font-weight:700}
+
+/* ===================== PROJECTS + MODAL ===================== */
+.pill{
+  display:inline-block;
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:999px;
+  padding:6px 10px;
+  font-size:12px;
+}
+
+.proj-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:16px;
+  margin-top:18px;
+}
+.proj-card{
+  text-align:left;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#fff;
+  padding:0;
+  overflow:hidden;
+  cursor:pointer;
+  appearance:none;
+  -webkit-appearance:none;
+  outline:none;
+  box-shadow:0 2px 0 rgba(0,0,0,.02);
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+.proj-card:hover{
+  transform: translateY(-2px);
+  border-color:#d7dce7;
+  box-shadow:0 14px 30px rgba(15,23,42,.12);
+}
+.proj-card .thumb{
+  height:160px;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(185,28,28,.20), transparent 40%),
+    radial-gradient(circle at 10% 80%, rgba(15,23,42,.25), transparent 45%),
+    linear-gradient(135deg,#e5e7eb,#cbd5e1);
+  position:relative;
+  overflow:hidden;
+}
+
+.thumb-img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:none; /* hidden until JS loads image */
+}
+.proj-card.has-cover .thumb-img{
+  display:block;
+}
+
+.proj-body{padding:14px}
+.proj-card h3{font-size:15px;margin:10px 0 6px;line-height:1.35}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;z-index:2000}
+.modal.show{display:block}
+.modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.modal-panel{
+  position:relative;
+  max-width:980px;
+  margin:60px auto;
+  background:#fff;
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.modal-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:14px;
+  padding:16px 18px;
+  border-bottom:1px solid var(--line);
+}
+.modal-close{
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:12px;
+  padding:10px 12px;
+  cursor:pointer;
+}
+.modal-gallery{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:10px;
+  padding:16px 18px 20px;
+}
+.modal-gallery img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid var(--line);
+}
+.modal-gallery .ph{
+  width:100%;
+  height:180px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:linear-gradient(135deg,#e5e7eb,#cbd5e1);
+}
+
+/* ===================== FOOTER ===================== */
+.footer{background:#0b1220;color:#fff;margin-top:40px}
+.footer-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  padding:22px 0;
+}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer a{color:#fff;text-decoration:underline;opacity:.9}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 980px){
+  .nav{display:none}
+  .nav-toggle{display:inline-flex}
+
+  /* brand cleaner on mobile */
+  .brand{min-width:auto}
+  .brand-sub{display:none}
+
+  .grid-3{grid-template-columns:1fr}
+  .focus{grid-template-columns:repeat(2,1fr)}
+  .proj-grid{grid-template-columns:1fr}
+  .modal-panel{margin:20px 12px}
+  .modal-gallery{grid-template-columns:1fr}
+  .modal-gallery img,.modal-gallery .ph{height:220px}
+  .hero-inner h1{font-size:36px}
+}
+@media (max-width: 520px){
+  .focus{grid-template-columns:1fr}
+  .brand-title{font-size:13px}
+  .brand-logo{height:34px}
+}

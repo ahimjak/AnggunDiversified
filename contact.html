@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anggun Diversified | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.jpg" alt="Anggun Diversified Logo" class="brand-logo">
+      <div class="brand-name">
+        <div class="brand-title">ANGGUN DIVERSIFIED</div>
+        <div class="brand-sub">Engineering & Construction</div>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li class="nav-item has-drop">
+          <button class="nav-btn" type="button" aria-expanded="false">
+            About <span class="caret">▾</span>
+          </button>
+          <div class="dropdown">
+            <a href="about.html">Company Overview</a>
+            <a href="about.html#mission">Mission & Vision</a>
+            <a href="about.html#values">Corporate Values</a>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-a" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-a" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-a" href="accreditations.html">Accreditations</a></li>
+        <li class="nav-item"><a class="nav-a" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-label="Open menu">Menu</button>
+  </div>
+
+  <div class="mobile" id="mobileMenu">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="accreditations.html">Accreditations</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<section class="section" style="margin-top:70px">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p class="muted">Reach us via our offices below or send a message using the form.</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>East Malaysia (Kuching)</h3>
+        <p class="muted">No. 279, Lot 2551, 3rd Floor, Lorong Rock No. 1, Central Park Commercial Centre, 3rd Mile, Rock Road, 93200 Kuching, Sarawak</p>
+        <p class="small"><b>Tel:</b> 082-417175 &nbsp; <b>Fax:</b> 082-253599</p>
+      </div>
+
+      <div class="card">
+        <h3>East Malaysia (Penampang)</h3>
+        <p class="muted">Lot 28, 2nd Floor, Beverly Hills Industrial Park, Jalan Bundusan, 89500 Penampang, Sabah</p>
+        <p class="small"><b>Tel:</b> 089-671170</p>
+      </div>
+
+      <div class="card">
+        <h3>West Malaysia (Cyberjaya)</h3>
+        <p class="muted">2nd Floor, J-3A-2, Jalan GC11, Glomac Cyberjaya, Cyber 4, 63000 Cyberjaya, Selangor</p>
+      </div>
+
+      <div class="card">
+        <h3>Send a Message</h3>
+        <form onsubmit="event.preventDefault(); alert('Message submitted (demo).');">
+          <div style="display:grid;gap:10px">
+            <input required placeholder="Your Name" style="padding:12px;border:1px solid #e6e9ef;border-radius:12px">
+            <input required type="email" placeholder="Your Email" style="padding:12px;border:1px solid #e6e9ef;border-radius:12px">
+            <textarea rows="5" placeholder="Your Message" style="padding:12px;border:1px solid #e6e9ef;border-radius:12px"></textarea>
+            <button class="btn" type="submit">Submit</button>
+          </div>
+        </form>
+        <p class="small" style="margin-top:10px">* Demo form (no backend yet).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <small>© 2026 Anggun Diversified Sdn. Bhd. (662788-M).</small>
+    <div style="display:flex;gap:14px;flex-wrap:wrap"><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
